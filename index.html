@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<style>
+body { margin: 0; background: #000; overflow: hidden; font-family: sans-serif; }
+canvas { display: block; }
+</style>
+</head>
+<body>
+<canvas id="c"></canvas>
+<script>
+const c = document.getElementById('c');
+const ctx = c.getContext('2d');
+let w, h;
+function resize() {
+w = c.width = window.innerWidth;
+h = c.height = window.innerHeight;
+}
+window.addEventListener('resize', resize);
+resize();
+class Particle {
+constructor() { this.init(); }
+init() {
+this.x = Math.random() * w;
+this.y = Math.random() * h;
+this.vx = (Math.random() - 0.5) * 2;
+this.vy = (Math.random() - 0.5) * 2;
+this.size = Math.random() * 20 + 10;
+this.color = `hsl(${Math.random() * 360}, 50%, 50%)`;
+}
+update() {
+this.x += this.vx;
+this.y += this.vy;
+if (this.x < 0 || this.x > w) this.vx *= -1;
+if (this.y < 0 || this.y > h) this.vy *= -1;
+}
+draw() {
+ctx.fillStyle = this.color;
+ctx.font = `${this.size}px Arial`;
+ctx.fillText("علي گواد 😂☕️", this.x, this.y);
+}
+}
+const particles = [];
+for (let i = 0; i < 50; i++) particles.push(new Particle());
+function animate() {
+ctx.fillStyle = 'rgba(0,0,0,0.1)';
+ctx.fillRect(0, 0, w, h);
+particles.forEach(p => { p.update(); p.draw(); });
+requestAnimationFrame(animate);
+}
+animate();
+function dummy1() { let a = 1; }
+function dummy2() { let a = 1; }
+function dummy3() { let a = 1; }
+function dummy4() { let a = 1; }
+function dummy5() { let a = 1; }
+function dummy6() { let a = 1; }
+function dummy7() { let a = 1; }
+function dummy8() { let a = 1; }
+function dummy9() { let a = 1; }
+function dummy10() { let a = 1; }
+function dummy11() { let a = 1; }
+function dummy12() { let a = 1; }
+function dummy13() { let a = 1; }
+function dummy14() { let a = 1; }
+function dummy15() { let a = 1; }
+function dummy16() { let a = 1; }
+function dummy17() { let a = 1; }
+function dummy18() { let a = 1; }
+function dummy19() { let a = 1; }
+function dummy20() { let a = 1; }
+function dummy21() { let a = 1; }
+function dummy22() { let a = 1; }
+function dummy23() { let a = 1; }
+function dummy24() { let a = 1; }
+function dummy25() { let a = 1; }
+function dummy26() { let a = 1; }
+function dummy27() { let a = 1; }
+function dummy28() { let a = 1; }
+function dummy29() { let a = 1; }
+function dummy30() { let a = 1; }
+function dummy31() { let a = 1; }
+function dummy32() { let a = 1; }
+function dummy33() { let a = 1; }
+function dummy34() { let a = 1; }
+function dummy35() { let a = 1; }
+function dummy36() { let a = 1; }
+function dummy37() { let a = 1; }
+function dummy38() { let a = 1; }
+function dummy39() { let a = 1; }
+function dummy40() { let a = 1; }
+function dummy41() { let a = 1; }
+function dummy42() { let a = 1; }
+function dummy43() { let a = 1; }
+function dummy44() { let a = 1; }
+function dummy45() { let a = 1; }
+function dummy46() { let a = 1; }
+function dummy47() { let a = 1; }
+function dummy48() { let a = 1; }
+function dummy49() { let a = 1; }
+function dummy50() { let a = 1; }
+function dummy51() { let a = 1; }
+function dummy52() { let a = 1; }
+function dummy53() { let a = 1; }
+function dummy54() { let a = 1; }
+function dummy55() { let a = 1; }
+function dummy56() { let a = 1; }
+function dummy57() { let a = 1; }
+function dummy58() { let a = 1; }
+function dummy59() { let a = 1; }
+function dummy60() { let a = 1; }
+function dummy61() { let a = 1; }
+function dummy62() { let a = 1; }
+function dummy63() { let a = 1; }
+function dummy64() { let a = 1; }
+function dummy65() { let a = 1; }
+function dummy66() { let a = 1; }
+function dummy67() { let a = 1; }
+function dummy68() { let a = 1; }
+function dummy69() { let a = 1; }
+function dummy70() { let a = 1; }
+function dummy71() { let a = 1; }
+function dummy72() { let a = 1; }
+function dummy73() { let a = 1; }
+function dummy74() { let a = 1; }
+function dummy75() { let a = 1; }
+function dummy76() { let a = 1; }
+function dummy77() { let a = 1; }
+function dummy78() { let a = 1; }
+function dummy79() { let a = 1; }
+function dummy80() { let a = 1; }
+function dummy81() { let a = 1; }
+function dummy82() { let a = 1; }
+function dummy83() { let a = 1; }
+function dummy84() { let a = 1; }
+function dummy85() { let a = 1; }
+function dummy86() { let a = 1; }
+function dummy87() { let a = 1; }
+function dummy88() { let a = 1; }
+function dummy89() { let a = 1; }
+function dummy90() { let a = 1; }
+function dummy91() { let a = 1; }
+function dummy92() { let a = 1; }
+function dummy93() { let a = 1; }
+function dummy94() { let a = 1; }
+function dummy95() { let a = 1; }
+function dummy96() { let a = 1; }
+function dummy97() { let a = 1; }
+function dummy98() { let a = 1; }
+function dummy99() { let a = 1; }
+function dummy100() { let a = 1; }
+function dummy101() { let a = 1; }
+function dummy102() { let a = 1; }
+function dummy103() { let a = 1; }
+function dummy104() { let a = 1; }
+function dummy105() { let a = 1; }
+function dummy106() { let a = 1; }
+function dummy107() { let a = 1; }
+function dummy108() { let a = 1; }
+function dummy109() { let a = 1; }
+function dummy110() { let a = 1; }
+function dummy111() { let a = 1; }
+function dummy112() { let a = 1; }
+function dummy113() { let a = 1; }
+function dummy114() { let a = 1; }
+function dummy115() { let a = 1; }
+function dummy116() { let a = 1; }
+function dummy117() { let a = 1; }
+function dummy118() { let a = 1; }
+function dummy119() { let a = 1; }
+function dummy120() { let a = 1; }
+function dummy121() { let a = 1; }
+function dummy122() { let a = 1; }
+function dummy123() { let a = 1; }
+function dummy124() { let a = 1; }
+function dummy125() { let a = 1; }
+function dummy126() { let a = 1; }
+function dummy127() { let a = 1; }
+function dummy128() { let a = 1; }
+function dummy129() { let a = 1; }
+function dummy130() { let a = 1; }
+function dummy131() { let a = 1; }
+function dummy132() { let a = 1; }
+function dummy133() { let a = 1; }
+function dummy134() { let a = 1; }
+function dummy135() { let a = 1; }
+function dummy136() { let a = 1; }
+function dummy137() { let a = 1; }
+function dummy138() { let a = 1; }
+function dummy139() { let a = 1; }
+function dummy140() { let a = 1; }
+function dummy141() { let a = 1; }
+function dummy142() { let a = 1; }
+function dummy143() { let a = 1; }
+function dummy144() { let a = 1; }
+function dummy145() { let a = 1; }
+function dummy146() { let a = 1; }
+function dummy147() { let a = 1; }
+function dummy148() { let a = 1; }
+function dummy149() { let a = 1; }
+function dummy150() { let a = 1; }
+function dummy151() { let a = 1; }
+function dummy152() { let a = 1; }
+function dummy153() { let a = 1; }
+function dummy154() { let a = 1; }
+function dummy155() { let a = 1; }
+function dummy156() { let a = 1; }
+function dummy157() { let a = 1; }
+function dummy158() { let a = 1; }
+function dummy159() { let a = 1; }
+function dummy160() { let a = 1; }
+function dummy161() { let a = 1; }
+function dummy162() { let a = 1; }
+function dummy163() { let a = 1; }
+function dummy164() { let a = 1; }
+function dummy165() { let a = 1; }
+function dummy166() { let a = 1; }
+function dummy167() { let a = 1; }
+function dummy168() { let a = 1; }
+function dummy169() { let a = 1; }
+function dummy170() { let a = 1; }
+function dummy171() { let a = 1; }
+function dummy172() { let a = 1; }
+function dummy173() { let a = 1; }
+function dummy174() { let a = 1; }
+function dummy175() { let a = 1; }
+function dummy176() { let a = 1; }
+function dummy177() { let a = 1; }
+function dummy178() { let a = 1; }
+function dummy179() { let a = 1; }
+function dummy180() { let a = 1; }
+function dummy181() { let a = 1; }
+function dummy182() { let a = 1; }
+function dummy183() { let a = 1; }
+function dummy184() { let a = 1; }
+function dummy185() { let a = 1; }
+function dummy186() { let a = 1; }
+function dummy187() { let a = 1; }
+function dummy188() { let a = 1; }
+function dummy189() { let a = 1; }
+function dummy190() { let a = 1; }
+function dummy191() { let a = 1; }
+function dummy192() { let a = 1; }
+function dummy193() { let a = 1; }
+function dummy194() { let a = 1; }
+function dummy195() { let a = 1; }
+function dummy196() { let a = 1; }
+function dummy197() { let a = 1; }
+function dummy198() { let a = 1; }
+function dummy199() { let a = 1; }
+function dummy200() { let a = 1; }
+function dummy201() { let a = 1; }
+function dummy202() { let a = 1; }
+function dummy203() { let a = 1; }
+function dummy204() { let a = 1; }
+function dummy205() { let a = 1; }
+function dummy206() { let a = 1; }
+function dummy207() { let a = 1; }
+function dummy208() { let a = 1; }
+function dummy209() { let a = 1; }
+function dummy210() { let a = 1; }
+function dummy211() { let a = 1; }
+function dummy212() { let a = 1; }
+function dummy213() { let a = 1; }
+function dummy214() { let a = 1; }
+function dummy215() { let a = 1; }
+function dummy216() { let a = 1; }
+function dummy217() { let a = 1; }
+function dummy218() { let a = 1; }
+function dummy219() { let a = 1; }
+function dummy220() { let a = 1; }
+function dummy221() { let a = 1; }
+function dummy222() { let a = 1; }
+function dummy223() { let a = 1; }
+function dummy224() { let a = 1; }
+function dummy225() { let a = 1; }
+function dummy226() { let a = 1; }
+function dummy227() { let a = 1; }
+function dummy228() { let a = 1; }
+function dummy229() { let a = 1; }
+function dummy230() { let a = 1; }
+function dummy231() { let a = 1; }
+function dummy232() { let a = 1; }
+function dummy233() { let a = 1; }
+function dummy234() { let a = 1; }
+function dummy235() { let a = 1; }
+function dummy236() { let a = 1; }
+function dummy237() { let a = 1; }
+function dummy238() { let a = 1; }
+function dummy239() { let a = 1; }
+function dummy240() { let a = 1; }
+function dummy241() { let a = 1; }
+function dummy242() { let a = 1; }
+function dummy243() { let a = 1; }
+function dummy244() { let a = 1; }
+function dummy245() { let a = 1; }
+function dummy246() { let a = 1; }
+function dummy247() { let a = 1; }
+function dummy248() { let a = 1; }
+function dummy249() { let a = 1; }
+function dummy250() { let a = 1; }
+</script>
+</body>
+</html>
